@@ -1,0 +1,12 @@
+{
+  "name": "user-management-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress tests for User Management App - Deloitte Machine Test",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^12.0.0"
+  }
+}
